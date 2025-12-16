@@ -1,0 +1,108 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+header {
+
+    display: flex;
+    justify-content: space-evenly;
+    height: 120px;
+    align-items: center;
+
+
+
+
+
+}
+
+a {
+
+    text-decoration-line: none;
+    color: black;
+
+}
+
+nav {
+
+    display: flex;
+    gap: 30px;
+
+}
+
+.image-interieur-text {
+    height: 700px;
+    background: url(./9877548.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.text-interieur-image{
+    
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: aliceblue;
+    align-items: center;
+    
+}
+
+.button{
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    width: 100px;
+}
+
+.cart{
+
+    display: flex;
+    gap: 20px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1{
+    
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 5px 3px wheat;
+}
+.box2{
+    
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 5px 3px wheat;
+}
+.box3{
+    
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 5px 3px wheat;
+}
+.box4{
+    
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 5px 3px wheat;
+    
+}
